@@ -18,7 +18,7 @@ _source ~/amber14/amber.sh _
      2. install gfortran 5   _sudo apt install gfortran-5_
      3. do the same for gcc and g++ i.e. _sudo apt install gcc-5_   _sudo apt install g++-5_
 
-Just because the compilers are installed does not mean they are used. To use the old compilers do the following in a terminal : 
+Just because the compilers are installed does not mean they are used. To use the old compilers do run the following three commands in a terminal : 
 
 _sudo update-alternatives --install /usr/bin/gfortran gfortran /usr/bin/gfortran-5_
 _sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-5_
