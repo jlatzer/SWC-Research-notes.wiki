@@ -1,4 +1,4 @@
-#Basic steps are as follows:# 
+## Basic steps are as follows: 
 * download ambertools from http://ambermd.org/AmberTools16-get.html (you must register)
 * extract the content of ambertools and put the folder in a convenient location (for this wiki I will assume you have amber14 and will install in /home/latzer/amber14) 
 * go to the directory /home/latzer/amber14, simply type cd /home/latzer/amber14 in the terminal 
