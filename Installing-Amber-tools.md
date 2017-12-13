@@ -13,7 +13,7 @@ _source ~/amber14/amber.sh _
 
 
 ## Things that might go wrong 
-* Amber tools and gfortran/gcc/g++ 7.2 seems bugged and will not always install cleanly, prefer to either use intel compilers (must download and install them from source files) or simply use ad older version of gfortran/gcc/g++. Version 5.4 works perfectly. Here is how you install and enable the older compilers
+Amber tools and gfortran/gcc/g++ 7.2 seems bugged and will not always install cleanly, prefer to either use intel compilers (must download and install them from source files) or simply use ad older version of gfortran/gcc/g++. Version 5.4 works perfectly. Here is how you install and enable the older compilers
      1. add Ubuntu-test PPA  type _sudo add-apt-repository ppa:ubuntu-toolchain-r/test_  followed by _sudo apt update_
      2. install gfortran 5   _sudo apt install gfortran-5_
      3. do the same for gcc and g++ i.e. _sudo apt install gcc-5_   _sudo apt install g++-5_
