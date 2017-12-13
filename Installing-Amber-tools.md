@@ -7,7 +7,9 @@
      2. type _make install_       again make sure all programs compile, this might easily take ~10min
  
 IMPORTANT - in order to run amber programs your shell needs to know where amber software is installed, i.e. you need to set the amberhome environment. To do so simpy go to your home directory and edit your .bashrc file (note that this file is hidden, so you won't see it with a simple ls command). Add the following lines (first line is a comment) to the end of your .bashrc file
+
 _# amber variables_
+
 _source ~/amber14/amber.sh _
 
 
