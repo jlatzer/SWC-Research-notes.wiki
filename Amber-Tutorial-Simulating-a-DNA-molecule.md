@@ -113,3 +113,15 @@ SIerra Helen and Kevin :)
 
  `/`
  
+2- Run the two files using these two commands
+
+**12 angstrom cut off**
+
+`$AMBERHOME/bin/sander -O -i polyAT_vac_md1_12Acut.in -o polyAT_vac_md1_12Acut.out -c polyAT_vac_init_min.rst -p polyAT_vac.prmtop -r polyAT_vac_md1_12Acut.rst -x polyAT_vac_md1_12Acut.mdcrd`
+
+**uncut**
+
+`$AMBERHOME/bin/sander -O -i polyAT_vac_md1_nocut.in -o polyAT_vac_md1_nocut.out -c polyAT_vac_init_min.rst -p polyAT_vac.prmtop -r polyAT_vac_md1_nocut.rst -x polyAT_vac_md1_nocut.mdcrd`
+
+To see progress of the simulations, `use tail -f polyAT_vac_md1_12Acut.out` in terminal.
+
